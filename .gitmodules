@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "argitect"]
 	path = argitect
-	url = https://https://github.com/jokergoo/argitect
+	url = https://github.com/jokergoo/argitect
